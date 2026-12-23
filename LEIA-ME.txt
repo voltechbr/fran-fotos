@@ -1,0 +1,5 @@
+Site Fran Batista Fotografia
+
+1. Extraia o ZIP inteiro e abra index.html.
+2. Para colocar no ar, envie todo o conteudo desta pasta para a hospedagem, mantendo as pastas css, js, img e video.
+3. As animacoes e a fonte vem da internet (GSAP, Lenis e Google Fonts).
